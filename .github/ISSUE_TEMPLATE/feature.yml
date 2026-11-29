@@ -1,0 +1,17 @@
+name: Teacher workflow or feature request
+description: Suggest a classroom task or a change to an existing workflow.
+body:
+  - type: textarea
+    id: task
+    attributes:
+      label: Classroom task
+      description: What is the teacher preparing and what should the student receive?
+    validations:
+      required: true
+  - type: textarea
+    id: improvement
+    attributes:
+      label: Proposed behavior
+      description: Describe the steps or output you would like, with a small example if available.
+    validations:
+      required: true

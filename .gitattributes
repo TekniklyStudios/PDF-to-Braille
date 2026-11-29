@@ -1,0 +1,5 @@
+* text=auto eol=lf
+FlexBraille_Studio.py -text
+*.png binary
+*.jpg binary
+*.pdf binary

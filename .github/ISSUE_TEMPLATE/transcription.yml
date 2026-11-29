@@ -1,0 +1,31 @@
+name: Transcription, layout, or export error
+description: Report incorrect wording, Braille, tables, graphics, or exported files.
+body:
+  - type: textarea
+    id: example
+    attributes:
+      label: Source and reproduction
+      description: Describe the source page and reproduction steps. Attach a small shareable or authored example where possible.
+    validations:
+      required: true
+  - type: textarea
+    id: settings
+    attributes:
+      label: App and output settings
+      description: Include the commit or file hash, UEB grade, import method, physical source page, sheet dimensions, and output format.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected result
+      description: Give the exact wording, math, cell association, or graphic feature that should appear.
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual result and Source-check message
+      description: Explain what appeared, what was omitted, or which output was held.
+    validations:
+      required: true

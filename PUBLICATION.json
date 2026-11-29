@@ -1,0 +1,145 @@
+{
+  "schema_version": 1,
+  "prepared_on": "2026-11-29",
+  "application": "FlexBraille_Studio.py",
+  "application_version": "1.16.0-candidate",
+  "application_sha256": "1ded034e5ba62cf5846ae78ce991043a4cc562974470aa2564cb175065e1c7ed",
+  "application_bytes": 9391237,
+  "based_on_application_sha256": "d702a2184ccc9a087bdd1ceea30c6ba186784250a6ce09b5521a256664876f8e",
+  "publication_change": {
+    "description": "Replace saved local user paths with portable paths inside the four authored demo bundles and renew their checksums.",
+    "source_path_fields_changed": 63,
+    "source_assets_byte_identical": true,
+    "other_application_code_byte_identical": true,
+    "original_byte_reversal_verified": true,
+    "bundles": [
+      {
+        "name": "_FB_CLASSROOM_EXAMPLE_PAYLOAD",
+        "payload_sha256": "5a559e9c8c0efe0f0c1e90fef588913213dfc7ba89c01f4b7e3a11b6001d8e1e",
+        "path_fields_changed": 39
+      },
+      {
+        "name": "_FB_GRAPH_EXAMPLE_PAYLOAD",
+        "payload_sha256": "9c5a7e24ca2baf8f3531b3bd245b5588f2762dfff698ad52c9930ad2479eeb6f",
+        "path_fields_changed": 16
+      },
+      {
+        "name": "_FB_ORDER_EXAMPLE_DATA",
+        "payload_sha256": "8e21cc0ccf4d3fdd9ca68e9b052d92735495966b656d76363ea697e2603578bc",
+        "path_fields_changed": 4
+      },
+      {
+        "name": "_FB_ANSWER_EXAMPLE_DATA",
+        "payload_sha256": "34db3082da8d58729ed47852926984d6d8c70d56352c13cdc6888893abe8c451",
+        "path_fields_changed": 4
+      }
+    ]
+  },
+  "fresh_publication_checks": {
+    "platform": "Windows 11 AMD64",
+    "python_version": "3.13.2",
+    "liblouis_version": "3.39.0",
+    "liblouis_library_sha256": "0f1194748deae4d2fc23888ae0787a5870b29a5a1095ab919b2a851ada020763",
+    "ueb": {
+      "total": 3648,
+      "passed": 3648,
+      "failed": 0,
+      "table_fingerprints_rechecked": true
+    },
+    "startup": {
+      "passed": 4,
+      "total": 4,
+      "checks": [
+        {
+          "name": "Normal entry point displayed one main window",
+          "passed": true,
+          "windows": [
+            "FlexBraille Studio 1.16.0-candidate"
+          ]
+        },
+        {
+          "name": "Main window contains an actual initialized workspace",
+          "passed": true
+        },
+        {
+          "name": "The actual startup worker verified all required components",
+          "passed": true,
+          "readiness": {
+            "python": true,
+            "liblouis": true,
+            "prusa": true,
+            "recognition": true
+          }
+        },
+        {
+          "name": "Normal Qt launch and quit exited successfully",
+          "passed": true,
+          "exit": 0
+        }
+      ]
+    },
+    "portable_demos": {
+      "checks": {
+        "working_and_release_source_preserved": true,
+        "exact_eight_data_and_checksum_edits": true,
+        "all_thirteen_embedded_source_assets_preserved": true,
+        "all_fifteen_demo_profiles_materialize_and_render": true,
+        "only_two_proved_materialized_metadata_changes": true,
+        "all_twelve_native_routes_generated": true,
+        "ten_non_table_native_geometry_digests_equal": true,
+        "both_grade_table_cells_dots_and_rule_paths_exact": true,
+        "same_saved_source_decisions_and_pending_holds": true,
+        "all_sixty_three_personal_paths_removed": true,
+        "no_secret_pattern_hits": true
+      },
+      "materialized_demo_profiles": 15,
+      "embedded_source_assets": 13,
+      "native_route_cases": 6,
+      "generated_native_routes_per_application": 12,
+      "grades": [
+        "UEB_G1",
+        "UEB_G2"
+      ],
+      "scope": "Original and public source assets, rendered previews, wording, native cells/dots/paths, saved decisions, and pending Source holds agree. Two path-derived metadata values and stock randomly generated table group IDs differ as documented in the local final receipt."
+    }
+  },
+  "historical_import_coverage": {
+    "pdfs": 924,
+    "physical_pages": 14240,
+    "scope": "Successful imports across historical development builds within the registered source collection.",
+    "catalog_sha256": "c2b367c05341ab7cd25042e225049e73df29c529340e78eb7335b2e2fe391197"
+  },
+  "limits": [
+    "The archive counts do not certify transcription accuracy or current-publication full-corpus coverage.",
+    "Known Source checks can miss OCR errors. Teacher source comparison remains necessary.",
+    "Figure previews and standalone exports have their own scope. Whole-page student routes can remain held.",
+    "Physical printing and tactile readability remain unverified by the recorded digital checks."
+  ],
+  "local_receipt_fingerprints": [
+    {
+      "local_evidence_name": "portable_demo_audit/PORTABLE_DEMOS_MANIFEST.json",
+      "sha256": "76084c0d15d2efc32cc8d321eec5c9590b62691960de0a4bea4b290bd1e8d209"
+    },
+    {
+      "local_evidence_name": "portable_demo_audit/PORTABLE_DEMOS_RUNTIME_QUALIFIED_FINAL.json",
+      "sha256": "54f9945e8b2b8fa7705bce3f8f5979108b93436b4caa39e40339b2d343455939"
+    },
+    {
+      "local_evidence_name": "portable_demo_audit/EMBEDDED_SOURCE_AND_SECRET_AUDIT.json",
+      "sha256": "6efe34993ed24e5dbe68a15b57e1052fda4e96735d8aefbb1d1281508e188a99"
+    },
+    {
+      "local_evidence_name": "publication_runtime/PUBLICATION_RUNTIME_1DED034E_QUALIFIED.json",
+      "sha256": "27330c7e83781db3e5862a3e43f4a961f0c599b7dfeaf693bbeb9b7824950734"
+    },
+    {
+      "local_evidence_name": "publication_runtime/startup_1ded034e/launch_1ded034e/RECEIPT.json",
+      "sha256": "fe8501e175fb05d9769da8e8712fa093cd92517132da02d0fe163cd404e84cf3"
+    },
+    {
+      "local_evidence_name": "publication_runtime/ueb_1ded034e/candidate_ueb_pinned_table_results.json",
+      "sha256": "8c9b5f8c316a49f92c24ab68fed36996d92d200e028599261f0bdd714fd5adaf"
+    }
+  ],
+  "receipt_availability": "Detailed development receipts are retained in the local workspace. The public record carries their hashes and summaries."
+}
