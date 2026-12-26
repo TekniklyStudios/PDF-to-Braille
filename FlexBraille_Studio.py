@@ -16618,11 +16618,15 @@ class FlexBrailleWindow(FBSubstrateOptionsMixin, QtWidgets.QMainWindow):
         try:
             records=[]
             with open(path,encoding="utf-8-sig",newline="") as stream:
-                reader=csv.DictReader(stream)
+                reader=csv.DictReader(stream,strict=True)
                 if not reader.fieldnames or not {"id","text"}.issubset(reader.fieldnames):
                     raise ValueError("CSV requires id and text columns.")
+                if len(set(reader.fieldnames))!=len(reader.fieldnames):
+                    raise ValueError("CSV column names must be unique.")
                 materials=set()
                 for row in reader:
+                    if None in row or None in row.values():
+                        raise ValueError(f"CSV row ending on line {reader.line_num} must match the header column count. Quote text containing commas.")
                     material=row.get("material","").strip()
                     if material:materials.add(material)
                     size=row.get("size","100x50").strip().lower().replace("×","x")

@@ -1,10 +1,13 @@
 {
   "schema_version": 1,
+  "application_sha256": "10aa0be8ca27b9eddc58664517581261bf505d2c9ae71f5b502897e71a39636d",
+  "application_bytes": 9391606,
+  "validation_scope": "Label CSV validation change checked with scripts/test_label_csv.py and scripts/check_repository.py. The publication history, runtime checks and receipts below apply to the previous application identified by published_application_sha256.",
   "prepared_on": "2026-11-29",
   "application": "FlexBraille_Studio.py",
   "application_version": "1.16.0-candidate",
-  "application_sha256": "1ded034e5ba62cf5846ae78ce991043a4cc562974470aa2564cb175065e1c7ed",
-  "application_bytes": 9391237,
+  "published_application_sha256": "1ded034e5ba62cf5846ae78ce991043a4cc562974470aa2564cb175065e1c7ed",
+  "published_application_bytes": 9391237,
   "based_on_application_sha256": "d702a2184ccc9a087bdd1ceea30c6ba186784250a6ce09b5521a256664876f8e",
   "publication_change": {
     "description": "Replace saved local user paths with portable paths inside the four authored demo bundles and renew their checksums.",

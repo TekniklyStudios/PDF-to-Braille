@@ -2,6 +2,8 @@
 
 The public application is derived from the recorded D702A218 development build. Its window identifies the application as `1.16.0-candidate`. `PUBLICATION.json` records the exact SHA-256 of the public Python file, the original build identity, and the scope of the publication checks.
 
+The current source adds label CSV validation after build 1DED034E. Run `python scripts/test_label_csv.py` for the import checks. The native and publication results below describe the earlier builds.
+
 For publication, 63 saved source-path fields in four compressed demonstration bundles were replaced with portable paths. Their bundle checksums were renewed. The authored source assets, transcript wording, saved review decisions, and other application code remain byte-identical to the recorded build. The local audit proved that reversing those eight payload/checksum edits reconstructs the original file exactly.
 
 The public copy 1DED034E passed the same 3,648 selected forward six-dot UEB cases with native Liblouis 3.39.0 and four normal startup checks. The UEB cases come from upstream Liblouis test material with pinned tables. They exercise the translator given known input. OCR, reading order, mathematical reconstruction, figure association, and physical printing have separate verification scopes.
